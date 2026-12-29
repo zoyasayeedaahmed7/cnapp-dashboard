@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Colours and font used across the page, e.g. bg-navy or text-ink. */
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --color-navy: #17166b;
+  --color-ink: #1b2140;
+  --color-muted: #5a6282;
+  --color-line: #d9dfec;
+  --color-page: #edf1f9;
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

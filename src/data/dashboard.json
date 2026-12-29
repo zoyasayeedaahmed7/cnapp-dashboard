@@ -1,0 +1,102 @@
+{
+  "title": "CNAPP Dashboard",
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "tab": "CSPM",
+      "description": "Are your cloud accounts connected and safe?",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "type": "donut",
+          "visible": true,
+          "data": [
+            { "label": "Connected", "value": 2, "color": "#4f75ff" },
+            { "label": "Not Connected", "value": 2, "color": "#dbe2ff" }
+          ]
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "type": "donut",
+          "visible": true,
+          "data": [
+            { "label": "Failed", "value": 1689, "color": "#b91c1c" },
+            { "label": "Warning", "value": 681, "color": "#facc15" },
+            { "label": "Not available", "value": 36, "color": "#cbd5e1" },
+            { "label": "Passed", "value": 7253, "color": "#16a34a" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "tab": "CWPP",
+      "description": "Is anything unusual happening in your running apps?",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "type": "empty",
+          "visible": true
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "type": "empty",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "tab": "Image",
+      "description": "Problems found inside your app images.",
+      "widgets": [
+        {
+          "id": "image-risk",
+          "name": "Image Risk Assessment",
+          "type": "bar",
+          "visible": true,
+          "unit": "Total Vulnerabilities",
+          "data": [
+            { "label": "Critical", "value": 9, "color": "#7f1d1d" },
+            { "label": "High", "value": 150, "color": "#dc2626" },
+            { "label": "Medium", "value": 811, "color": "#fb923c" },
+            { "label": "Low", "value": 500, "color": "#fcd34d" }
+          ]
+        },
+        {
+          "id": "image-issues",
+          "name": "Image Security Issues",
+          "type": "bar",
+          "visible": true,
+          "unit": "Total Images",
+          "data": [
+            { "label": "Critical", "value": 1, "color": "#7f1d1d" },
+            { "label": "High", "value": 1, "color": "#dc2626" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "name": "Ticket Overview",
+      "tab": "Ticket",
+      "description": "Issues your team is working on.",
+      "widgets": [
+        {
+          "id": "open-tickets",
+          "name": "Open Tickets",
+          "type": "text",
+          "visible": true,
+          "text": "12 tickets are open. 3 of them are high priority."
+        }
+      ]
+    }
+  ]
+}
