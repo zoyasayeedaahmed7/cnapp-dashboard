@@ -5,7 +5,7 @@ export default function CategorySection({ category, onAddWidget }) {
 
   return (
     <section className="mb-10" aria-label={category.name}>
-      <h2 className="font-semibold">{category.name}</h2>
+      <h2 className="font-semibold">{category.name} ({visibleWidgets.length})</h2>
       <p className="mb-3 text-sm text-muted">{category.description}</p>
 
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
